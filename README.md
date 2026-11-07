@@ -6,6 +6,7 @@ If you're waiting for a review from me, please reach out to me via Slack / email
 Thanks!
 
 ![alt text](https://github.com/csoonNvidia/csoonNvidia/blob/main/reviewCodeMeme.png "Code Review")
+meme source: #cdd-memes internal slack channel
 
 csoon
 Internal Nvidia site (requires being in Nvidia VPN to access this private IP): http://csoon.nvidia.com:1234/index.html
