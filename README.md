@@ -8,6 +8,8 @@ Thanks!
 ![alt text](https://github.com/csoonNvidia/csoonNvidia/blob/main/reviewCodeMeme.png "Code Review")
 meme source: #cdd-memes internal slack channel
 
+![alt text](https://github.com/csoonNvidia/csoonNvidia/blob/main/AICodeReviewer.jpeg "AI Code Review")
+
 csoon
 Internal Nvidia site (requires being in Nvidia VPN to access this private IP): http://csoon.nvidia.com:1234/index.html
 note: If you still can't access it with VPN, it means my dev-vm restarted and I haven't brought it back up. 
